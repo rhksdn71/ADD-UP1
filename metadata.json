@@ -1,0 +1,11 @@
+{
+  "name": "애드업 마케팅 | 부동산 분양 광고 전문 대행사",
+  "short_name": "애드업",
+  "description": "성과가 쌓이는 마케팅 애드업. 분양 현장 완판을 위한 성과형 DB 수집 및 부동산 특화 콘텐츠 전략 파트너.",
+  "requestFramePermissions": [],
+  "lang": "ko-KR",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#1e40af",
+  "background_color": "#f8faff"
+}
